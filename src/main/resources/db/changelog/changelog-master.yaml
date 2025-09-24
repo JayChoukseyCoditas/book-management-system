@@ -1,0 +1,25 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-create-all-tables
+      author: Jay Chouksey
+      comment: create all required tables
+      changes:
+        - sqlFile:
+            dbms: mysql
+            encoding: utf8
+            path: common/001-create-all-tables.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+            stripComments: true
+  - changeSet:
+      id: 002-create-admins
+      author: Jay Chouksey
+      comment: create admins
+      changes:
+        - sqlFile:
+            dbms: mysql
+            encoding: utf8
+            path: common/002-create-admins.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+            stripComments: true
